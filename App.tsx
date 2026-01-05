@@ -41,7 +41,7 @@ const Header = () => (
   <header className="bg-slate-900/70 backdrop-blur-lg p-4 sticky top-0 z-10 border-b border-slate-700/50">
     <div className="container mx-auto flex items-center gap-3">
       <QrCodeIcon className="w-8 h-8 text-sky-400" />
-      <h1 className="text-xl md:text-2xl font-bold text-slate-100 tracking-tight">QR Code Suite</h1>
+      <h1 className="text-xl md:text-2xl font-bold text-slate-100 tracking-tight">QR Code Generator & Scanner</h1>
     </div>
   </header>
 );
